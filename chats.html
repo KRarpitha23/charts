@@ -1,0 +1,15 @@
+<canvas id="barChart"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+new Chart(document.getElementById("barChart"), {
+    type: "bar",
+    data: {
+        labels: ["Java", "Python", "C", "JavaScript"],
+        datasets: [{
+            label: "Students",
+            data: [30, 45, 25, 40]
+        }]
+    }
+});
+</script>
